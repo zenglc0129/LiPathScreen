@@ -87,7 +87,7 @@ def supplemental():
             ax.tick_params(length=2.1, width=0.6, pad=2, labelsize=8)
             ax.spines["bottom"].set_linewidth(0.6)
             ax.spines["left"].set_linewidth(0.6)
-            ax.grid(axis="y", color="#DDE5E9", linewidth=0.48, zorder=0)
+            ax.grid(axis="y", color="#DDE5E9", linewidth=0.50, zorder=0)
             ax.set_axisbelow(True)
 
     handles = [Line2D([], [], linewidth=1.1, markeredgewidth=0.7, **style)

@@ -26,17 +26,17 @@ def mechanism():
                      mfc='white' if m=='dft' else c) for m,lab,c,mk,ls in specs]
     legend.append(Line2D([],[],label='DFT maximum on A',ls=':',color=INK,lw=1.2))
     fig.legend(handles=legend,ncol=5,loc='upper center',bbox_to_anchor=(.52,.998),frameon=False,
-               columnspacing=1.0,handletextpad=.42,handlelength=1.7,fontsize=7.75)
+               columnspacing=1.0,handletextpad=.42,handlelength=1.7,fontsize=8.0)
     left=[.103,.412,.721]
     for i,(code,base,title,yr,yt) in enumerate([('P03',.719,'(a)  P03   Common overestimate',(-.13,.735),[0,.3,.6]),
             ('P05',.472,'(b)  P05   Common underestimate',(-.84,1.25),[-.6,0,.6,1.2])]):
         case=next(r for r in cases if r['case']==code)
         fig.text(.019,base+.197,title,weight='bold',fontsize=9.15)
-        fig.text(.965,base+.197,'Li detour  %.3f Å     Host RMS  %.3f Å'%(float(case['A_detour']),float(case['A_host_rms'])),ha='right',fontsize=7.8,color=GRAY)
+        fig.text(.965,base+.197,'Li detour  %.3f Å     Host RMS  %.3f Å'%(float(case['A_detour']),float(case['A_host_rms'])),ha='right',fontsize=8.0,color=GRAY)
         for j,(t,label) in enumerate([('A','A   Archived'),('B','B   Linear'),('IDPP','IDPP')]):
             ax=fig.add_axes((left[j],base,.249,.146))
             ax.set(ylim=yr,xlim=(-.03,1.03),yticks=yt,xticks=[0,.5,1])
-            ax.tick_params(pad=2,length=2.1,width=.65,labelsize=7.4)
+            ax.tick_params(pad=2,length=2.1,width=.65,labelsize=8.0)
             if i==0:ax.set_xticklabels([])
             else:ax.set_xticklabels(['0','0.5','1'])
             if j:ax.set_yticklabels([])
@@ -60,7 +60,7 @@ def mechanism():
     ax.axvline(1,color=GRAY,lw=.8,ls=':')
     ax.yaxis.set_minor_locator(NullLocator())
     ax.set_yticks([.001,.01,.1,1,10,100,1000],labels=['≤0.001','0.01','0.1','1','10','100','1000'])
-    ax.tick_params(labelsize=7.5,length=2.2,pad=2)
+    ax.tick_params(labelsize=8.0,length=2.2,pad=2)
     ax.set_xlabel('Minimum interior pair distance (Å)',fontsize=8.3,labelpad=2.8)
     ax.set_ylabel('Spread (eV)',fontsize=8.3,labelpad=2)
     legend=[]
@@ -70,9 +70,9 @@ def mechanism():
         x,y=zip(*pts)
         ax.scatter(x,y,s=10 if not idx else 18,edgecolors=c,marker=m,facecolors='none' if idx<2 else c,lw=.85)
         legend.append(Line2D([],[],marker=m,color=c,ls='',mfc='white' if idx<2 else c,label=label+' ('+str(len(s))+')',ms=4.2))
-    ax.text(.27,2.4,'11 contacts',fontsize=7.4,color=NAVY)
-    ax.text(.27,.025,'s ≤ 0.10 eV',fontsize=7.4,color=NAVY)
+    ax.text(.27,2.4,'11 contacts',fontsize=8.0,color=NAVY)
+    ax.text(.27,.025,'s ≤ 0.10 eV',fontsize=8.0,color=NAVY)
     fig.legend(handles=legend,loc='center left',bbox_to_anchor=(.711,.207),frameon=False,
-               fontsize=7.65,handlelength=1.05,handletextpad=.45,labelspacing=.97,title='Development events',title_fontsize=8)
+               fontsize=8.0,handlelength=1.05,handletextpad=.45,labelspacing=.97,title='Development events',title_fontsize=8)
     save(fig,'Fig4_mechanisms')
 if __name__=='__main__':mechanism()

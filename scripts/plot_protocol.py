@@ -45,7 +45,7 @@ def protocol():
         a.plot(pts,y,color=c,lw=1.32)
         a.scatter(pts[1:-1],y[1:-1],marker='o' if x==1 else 's',s=25,color='white',edgecolor=c,zorder=4)
         a.scatter(pts[[0,-1]],y[[0,-1]],s=35,marker='D',color=NAVY,zorder=4)
-    label(1,44,'Schematic image sequences. Filled diamonds denote shared endpoints.',GRAY,7.8)
+    label(1,44,'Schematic image sequences. Filled diamonds denote shared endpoints.',GRAY,8.0)
     a.plot([1,99],[38,38],color='#ACC0C9',lw=.7)
     label(1,31,'(b)  Evaluate each representation against one archived DFT reference',s=9.4,w='bold')
     label(1,20,'Three checkpoints',s=8.6,w='bold')
