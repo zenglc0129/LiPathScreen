@@ -1,0 +1,294 @@
+{
+  "classes": {
+    "O": {
+      "events": 20,
+      "hosts": 13,
+      "a5": 20,
+      "a_large": 3,
+      "transition": {
+        "new": 17,
+        "persistent": 2,
+        "reversal": 1
+      },
+      "template": {
+        "positive shift": 15,
+        "outside": 5
+      },
+      "medians": {
+        "A_e": 0.01060097028613427,
+        "shift": 0.281156714563906,
+        "B_e": 0.27931238933672375,
+        "A_dmin": 1.7631495586108001,
+        "B_dmin": 1.62882149030913,
+        "B_li_min": 1.6465588705832417,
+        "A_detour": 0.32626177983621324,
+        "A_host_rms": 0.03954859090652821,
+        "A_host_rms_max": 0.04170302783614921
+      }
+    },
+    "U": {
+      "events": 3,
+      "hosts": 3,
+      "a5": 3,
+      "a_large": 2,
+      "transition": {
+        "persistent": 1,
+        "new": 1,
+        "reversal": 1
+      },
+      "template": {
+        "outside": 3
+      },
+      "medians": {
+        "A_e": 0.017385919221169388,
+        "shift": -0.4430281158121261,
+        "B_e": -0.32931982000002336,
+        "A_dmin": 1.821744337985843,
+        "B_dmin": 1.656909939792548,
+        "B_li_min": 1.6569099397925477,
+        "A_detour": 0.29653035627243335,
+        "A_host_rms": 0.06219809098738758,
+        "A_host_rms_max": 0.08116402050422686
+      }
+    },
+    "higher": {
+      "events": 130,
+      "hosts": 54,
+      "a5": 103,
+      "a_large": 53,
+      "transition": {},
+      "template": {},
+      "medians": {
+        "A_e": -0.006905022070384348,
+        "shift": 0.6539224794862122,
+        "B_e": 0.709278511969103,
+        "A_dmin": 1.7706068017014562,
+        "B_dmin": 1.5301565204155716,
+        "B_li_min": 1.5940690666809605,
+        "A_detour": 0.4092987452916021,
+        "A_host_rms": 0.05501080995540694,
+        "A_host_rms_max": 0.059531181038907144
+      }
+    },
+    "within": {
+      "events": 15,
+      "hosts": 10,
+      "a5": 15,
+      "a_large": 1,
+      "transition": {},
+      "template": {},
+      "medians": {
+        "A_e": 0.0,
+        "shift": 0.023663076264597294,
+        "B_e": 0.03928340905207506,
+        "A_dmin": 1.8207781687355808,
+        "B_dmin": 1.7627470451519596,
+        "B_li_min": 1.8187912989605524,
+        "A_detour": 0.1564639851406045,
+        "A_host_rms": 0.03558352302668924,
+        "A_host_rms_max": 0.041187442519496596
+      }
+    },
+    "large_low": {
+      "events": 23,
+      "hosts": 16,
+      "a5": 23,
+      "a_large": 5,
+      "transition": {
+        "new": 18,
+        "persistent": 3,
+        "reversal": 2
+      },
+      "template": {
+        "positive shift": 15,
+        "outside": 8
+      },
+      "medians": {
+        "A_e": 0.016655262448693975,
+        "shift": 0.25382232666015625,
+        "B_e": 0.27494153585809045,
+        "A_dmin": 1.7725687350892938,
+        "B_dmin": 1.6368260714425782,
+        "B_li_min": 1.6475054382994903,
+        "A_detour": 0.32434999241864193,
+        "A_host_rms": 0.04023958585370975,
+        "A_host_rms_max": 0.04572349284109416
+      }
+    },
+    "all": {
+      "events": 168,
+      "hosts": 59,
+      "a5": 141,
+      "a_large": 59,
+      "transition": {
+        "new": 18,
+        "persistent": 3,
+        "reversal": 2
+      },
+      "template": {
+        "positive shift": 15,
+        "outside": 8
+      },
+      "medians": {
+        "A_e": 0.0,
+        "shift": 0.4800093504795768,
+        "B_e": 0.5711187482925766,
+        "A_dmin": 1.7773605161593653,
+        "B_dmin": 1.5641591900334086,
+        "B_li_min": 1.6391748519380536,
+        "A_detour": 0.3410339488008708,
+        "A_host_rms": 0.05091082752926748,
+        "A_host_rms_max": 0.056642293537886995
+      }
+    }
+  },
+  "counts": {
+    "higher": 130,
+    "within": 15,
+    "O": 20,
+    "U": 3
+  },
+  "profile_count": 1245,
+  "matched_case_count": 23,
+  "exceptions": [
+    {
+      "dev_id": "DEV024",
+      "case": "P06",
+      "host": "D021",
+      "B_class": "U",
+      "A_sign": "other",
+      "A_e": -0.19652685857181496,
+      "B_e": -0.32931982000002336,
+      "shift": -0.1327929614282084,
+      "transition": "persistent",
+      "B_dmin": "1.656909939792548",
+      "A_detour": "0.29653035627243335",
+      "A_host_rms": "0.06219809098738758"
+    },
+    {
+      "dev_id": "DEV042",
+      "case": "P04",
+      "host": "D017",
+      "B_class": "O",
+      "A_sign": "within",
+      "A_e": 0.0755939349609207,
+      "B_e": 0.2242755755859207,
+      "shift": 0.148681640625,
+      "transition": "new",
+      "B_dmin": "1.470314920792853",
+      "A_detour": "0.28821713636172175",
+      "A_host_rms": "7.744903873427042e-16"
+    },
+    {
+      "dev_id": "DEV071",
+      "case": "P02",
+      "host": "D027",
+      "B_class": "O",
+      "A_sign": "O",
+      "A_e": 0.1920250469225948,
+      "B_e": 0.2818540149706905,
+      "shift": 0.0898289680480957,
+      "transition": "persistent",
+      "B_dmin": "1.6486859493229868",
+      "A_detour": "0.38211019588308104",
+      "A_host_rms": "0.07037025004065549"
+    },
+    {
+      "dev_id": "DEV074",
+      "case": "",
+      "host": "D040",
+      "B_class": "O",
+      "A_sign": "within",
+      "A_e": -0.014444732650133574,
+      "B_e": 0.16816372162128346,
+      "shift": 0.18260845427141703,
+      "transition": "new",
+      "B_dmin": "1.66856354901285",
+      "A_detour": "0.17417591613756792",
+      "A_host_rms": "0.04572349284109416"
+    },
+    {
+      "dev_id": "DEV091",
+      "case": "P01",
+      "host": "D001",
+      "B_class": "O",
+      "A_sign": "O",
+      "A_e": 0.33842945906701516,
+      "B_e": 0.31418149999512934,
+      "shift": -0.024247959071885816,
+      "transition": "persistent",
+      "B_dmin": "1.268488209812849",
+      "A_detour": "0.5213168078511933",
+      "A_host_rms": "0.11820372368762783"
+    },
+    {
+      "dev_id": "DEV100",
+      "case": "",
+      "host": "D047",
+      "B_class": "O",
+      "A_sign": "U",
+      "A_e": -0.3859450699999343,
+      "B_e": 0.22752386524939539,
+      "shift": 0.6134689352493297,
+      "transition": "reversal",
+      "B_dmin": "1.546402108492814",
+      "A_detour": "0.29986079690204154",
+      "A_host_rms": "0.03541171633077711"
+    },
+    {
+      "dev_id": "DEV151",
+      "case": "P07",
+      "host": "D026",
+      "B_class": "U",
+      "A_sign": "within",
+      "A_e": 0.017385919221169388,
+      "B_e": -0.4256421965909567,
+      "shift": -0.4430281158121261,
+      "transition": "new",
+      "B_dmin": "2.39780511271532",
+      "A_detour": "0.20248909452125397",
+      "A_host_rms": "0.27275834407915295"
+    },
+    {
+      "dev_id": "DEV165",
+      "case": "P05",
+      "host": "D033",
+      "B_class": "U",
+      "A_sign": "O",
+      "A_e": 0.29026656348764845,
+      "B_e": -0.19931602746953558,
+      "shift": -0.48958259095718404,
+      "transition": "reversal",
+      "B_dmin": "1.5544082196962978",
+      "A_detour": "0.44100383160942236",
+      "A_host_rms": "2.760143794687982e-19"
+    }
+  ],
+  "checks": {
+    "DFT": {
+      "comparisons": 168,
+      "max_difference": 0.0
+    },
+    "T1": {
+      "comparisons": 336,
+      "max_difference": 0.0
+    },
+    "case_energies": {
+      "comparisons": 138,
+      "max_difference": 0.0
+    },
+    "case_distances": {
+      "comparisons": 46,
+      "max_difference": 0.0
+    },
+    "case_delta": {
+      "comparisons": 23,
+      "max_difference": 0.0
+    },
+    "signed_closure": {
+      "comparisons": 168,
+      "max_difference": 0.0
+    }
+  },
+  "rules": "B low and large. New means |eA| < 0.15, persistent and reversal refer to signed A errors at or above that margin. A proposed O signature needs a positive shift above 0.20 eV with A inside tolerance. A proposed U signature needs all three A predictions low by at least 0.15 eV and eA at most -0.19 eV. These are post hoc descriptive checks, not classifiers or physical causes."
+}

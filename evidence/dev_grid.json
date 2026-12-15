@@ -1,0 +1,353 @@
+{
+  "definitions": {
+    "q": "median across three models of each model's maximum sampled energy minus initial energy",
+    "risk": "fraction with abs(q - forward reference) >= 0.15 eV, inclusive tolerance 1e-12 eV",
+    "estimand": "equally weighted development events; descriptive statistics",
+    "percentiles": "linear interpolation at (n-1)*p",
+    "subsets_zero_based": {
+      "B5_01356": [
+        0,
+        1,
+        3,
+        5,
+        6
+      ],
+      "B5_02346": [
+        0,
+        2,
+        3,
+        4,
+        6
+      ]
+    },
+    "B_grid": "seven cached linear MIC frames at t = j/6, j = 0,...,6",
+    "interpretation": "Both subsets retain endpoints and center. These nested, nonuniform grids are neither independent evaluations nor uniform five-image paths. The two observed drops do not bound every possible discretization. The A/B difference combines path geometry and sampling.",
+    "dev_group": "development-only codes assigned by sorted host group ID"
+  },
+  "strata": {
+    "all": {
+      "events": 168,
+      "groups": 59,
+      "estimators": {
+        "A": {
+          "signed_error_eV": {
+            "mean": 0.07956658885347051,
+            "median": 0.0,
+            "p90": 0.3768561246494187,
+            "max": 2.8450747572932187
+          },
+          "absolute_error_eV": {
+            "mean": 0.2028135223072227,
+            "median": 0.08544681986967362,
+            "p90": 0.46714047989236196,
+            "max": 2.8450747572932187
+          },
+          "risk": {
+            "large_errors": 59,
+            "denominator": 168,
+            "fraction": 0.35119047619047616
+          }
+        },
+        "B7": {
+          "signed_error_eV": {
+            "mean": 2.6432069503554407,
+            "median": 0.5711187482925766,
+            "p90": 5.330011994324778,
+            "max": 69.72036692060055
+          },
+          "absolute_error_eV": {
+            "mean": 2.6766289806600208,
+            "median": 0.5773628664306045,
+            "p90": 5.330011994324778,
+            "max": 69.72036692060055
+          },
+          "risk": {
+            "large_errors": 142,
+            "denominator": 168,
+            "fraction": 0.8452380952380952
+          }
+        },
+        "B5_01356": {
+          "signed_error_eV": {
+            "mean": 2.561000891331704,
+            "median": 0.5411605401603197,
+            "p90": 5.20947718155635,
+            "max": 69.72036692060055
+          },
+          "absolute_error_eV": {
+            "mean": 2.595445527297554,
+            "median": 0.5586764525205012,
+            "p90": 5.20947718155635,
+            "max": 69.72036692060055
+          },
+          "risk": {
+            "large_errors": 140,
+            "denominator": 168,
+            "fraction": 0.8333333333333334
+          }
+        },
+        "B5_02346": {
+          "signed_error_eV": {
+            "mean": 2.642724534223,
+            "median": 0.5711187482925766,
+            "p90": 5.330011994324778,
+            "max": 69.72036692060055
+          },
+          "absolute_error_eV": {
+            "mean": 2.676204819765676,
+            "median": 0.5773628664306045,
+            "p90": 5.330011994324778,
+            "max": 69.72036692060055
+          },
+          "risk": {
+            "large_errors": 141,
+            "denominator": 168,
+            "fraction": 0.8392857142857143
+          }
+        }
+      },
+      "B7_minus_nested5_eV": {
+        "B5_01356": {
+          "mean": 0.08220605902373719,
+          "median": 0.0,
+          "p90": 0.04446666386401155,
+          "max": 4.284120082855225,
+          "strictly_positive": 24,
+          "above_1e_minus_12_eV": 24,
+          "denominator": 168
+        },
+        "B5_02346": {
+          "mean": 0.00048241613244080046,
+          "median": 0.0,
+          "p90": 0.0,
+          "max": 0.04375934600830078,
+          "strictly_positive": 4,
+          "above_1e_minus_12_eV": 4,
+          "denominator": 168
+        }
+      },
+      "absolute_B7_minus_A_eV": {
+        "mean": 2.6198161397405406,
+        "median": 0.5035531419215431,
+        "p90": 5.307110386810211,
+        "max": 69.54490944568727
+      }
+    },
+    "A5": {
+      "events": 141,
+      "groups": 54,
+      "estimators": {
+        "A": {
+          "signed_error_eV": {
+            "mean": 0.0436192489385629,
+            "median": 0.0,
+            "p90": 0.3358704123689904,
+            "max": 1.072239875793457
+          },
+          "absolute_error_eV": {
+            "mean": 0.14768269900169162,
+            "median": 0.07138510231754935,
+            "p90": 0.37097867422608033,
+            "max": 1.2112572478340553
+          },
+          "risk": {
+            "large_errors": 40,
+            "denominator": 141,
+            "fraction": 0.28368794326241137
+          }
+        },
+        "B7": {
+          "signed_error_eV": {
+            "mean": 1.4263627689727068,
+            "median": 0.44306836308248876,
+            "p90": 1.2783691121118181,
+            "max": 69.72036692060055
+          },
+          "absolute_error_eV": {
+            "mean": 1.4661847625270998,
+            "median": 0.45780511420377934,
+            "p90": 1.2783691121118181,
+            "max": 69.72036692060055
+          },
+          "risk": {
+            "large_errors": 115,
+            "denominator": 141,
+            "fraction": 0.8156028368794326
+          }
+        },
+        "B5_01356": {
+          "signed_error_eV": {
+            "mean": 1.416134503741107,
+            "median": 0.4090423622385515,
+            "p90": 1.2783691121118181,
+            "max": 69.72036692060055
+          },
+          "absolute_error_eV": {
+            "mean": 1.4571749210621203,
+            "median": 0.4399665465485896,
+            "p90": 1.2783691121118181,
+            "max": 69.72036692060055
+          },
+          "risk": {
+            "large_errors": 113,
+            "denominator": 141,
+            "fraction": 0.8014184397163121
+          }
+        },
+        "B5_02346": {
+          "signed_error_eV": {
+            "mean": 1.4260983252546802,
+            "median": 0.44306836308248876,
+            "p90": 1.2783691121118181,
+            "max": 69.72036692060055
+          },
+          "absolute_error_eV": {
+            "mean": 1.465989729305528,
+            "median": 0.45780511420377934,
+            "p90": 1.2783691121118181,
+            "max": 69.72036692060055
+          },
+          "risk": {
+            "large_errors": 115,
+            "denominator": 141,
+            "fraction": 0.8156028368794326
+          }
+        }
+      },
+      "B7_minus_nested5_eV": {
+        "B5_01356": {
+          "mean": 0.010228265231599844,
+          "median": 0.0,
+          "p90": 0.01246177109430846,
+          "max": 0.2841042553324087,
+          "strictly_positive": 17,
+          "above_1e_minus_12_eV": 17,
+          "denominator": 141
+        },
+        "B5_02346": {
+          "mean": 0.00026444371802662194,
+          "median": 0.0,
+          "p90": 0.0,
+          "max": 0.02364635467529297,
+          "strictly_positive": 3,
+          "above_1e_minus_12_eV": 3,
+          "denominator": 141
+        }
+      },
+      "absolute_B7_minus_A_eV": {
+        "mean": 1.4404139803120615,
+        "median": 0.44495510079491396,
+        "p90": 1.3465902629933453,
+        "max": 69.54490944568727
+      }
+    },
+    "A7": {
+      "events": 27,
+      "groups": 19,
+      "estimators": {
+        "A": {
+          "signed_error_eV": {
+            "mean": 0.26729158618687693,
+            "median": -0.04065205015206175,
+            "p90": 1.1930462647486828,
+            "max": 2.8450747572932187
+          },
+          "absolute_error_eV": {
+            "mean": 0.4907189329027738,
+            "median": 0.24264257925801758,
+            "p90": 1.1930462647486828,
+            "max": 2.8450747572932187
+          },
+          "risk": {
+            "large_errors": 19,
+            "denominator": 27,
+            "fraction": 0.7037037037037037
+          }
+        },
+        "B7": {
+          "signed_error_eV": {
+            "mean": 8.997837675354162,
+            "median": 3.053861356026573,
+            "p90": 23.611257179998276,
+            "max": 33.147618538089546
+          },
+          "absolute_error_eV": {
+            "mean": 8.997837675354162,
+            "median": 3.053861356026573,
+            "p90": 23.611257179998276,
+            "max": 33.147618538089546
+          },
+          "risk": {
+            "large_errors": 27,
+            "denominator": 27,
+            "fraction": 1.0
+          }
+        },
+        "B5_01356": {
+          "signed_error_eV": {
+            "mean": 8.539747582082597,
+            "median": 2.743246074327317,
+            "p90": 23.611257179998276,
+            "max": 33.147618538089546
+          },
+          "absolute_error_eV": {
+            "mean": 8.539747582082597,
+            "median": 2.743246074327317,
+            "p90": 23.611257179998276,
+            "max": 33.147618538089546
+          },
+          "risk": {
+            "large_errors": 27,
+            "denominator": 27,
+            "fraction": 1.0
+          }
+        },
+        "B5_02346": {
+          "signed_error_eV": {
+            "mean": 8.996216958835337,
+            "median": 3.053861356026573,
+            "p90": 23.611257179998276,
+            "max": 33.147618538089546
+          },
+          "absolute_error_eV": {
+            "mean": 8.996216958835337,
+            "median": 3.053861356026573,
+            "p90": 23.611257179998276,
+            "max": 33.147618538089546
+          },
+          "risk": {
+            "large_errors": 26,
+            "denominator": 27,
+            "fraction": 0.9629629629629629
+          }
+        }
+      },
+      "B7_minus_nested5_eV": {
+        "B5_01356": {
+          "mean": 0.4580900932715655,
+          "median": 0.0,
+          "p90": 1.7902465636112312,
+          "max": 4.284120082855225,
+          "strictly_positive": 7,
+          "above_1e_minus_12_eV": 7,
+          "denominator": 27
+        },
+        "B5_02346": {
+          "mean": 0.0016207165188259548,
+          "median": 0.0,
+          "p90": 0.0,
+          "max": 0.04375934600830078,
+          "strictly_positive": 1,
+          "above_1e_minus_12_eV": 1,
+          "denominator": 27
+        }
+      },
+      "absolute_B7_minus_A_eV": {
+        "mean": 8.77891630564482,
+        "median": 3.3043132162505344,
+        "p90": 22.515530133337343,
+        "max": 32.80732206141022
+      }
+    }
+  }
+}

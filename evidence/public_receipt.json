@@ -1,0 +1,27 @@
+{
+  "analysis_freeze": "2026-12-15T14:28:20.4917288+08:00",
+  "protocol": "b6228c272a7126bc67ef2928f8c96536c4e92fe87b6834f3066352e8302705cb",
+  "historical_prediction_commitment": "0f06937df22c095dfc3830df17b9b0d6b1f7ca1091aa7c8021805fef439bea20",
+  "historical_reference_digest": "632990c65aae5678f3d87b167ec0d997fc6bee5ee0431305c50749b57fbbf4ce",
+  "checkpoints": {
+    "mp": "f80e992b65ab8f88fdf26964511357c022e92704e4d9bcd086652635a8495b32",
+    "omat": "d4b14be9afa294eebdbe31a0280b26a0fa29715771e978cbfd3ca24e0d90307a",
+    "chgnet": "d14ab7c0f093efe64b60a7bcd540bca10e74fb7f46c86108a079af60524659d1"
+  },
+  "fields": {
+    "event_id": "Lowercase SHA-256 of UTF-8 source path_id, sorted in ascending digest order; deterministic pseudonym.",
+    "host": "G001 through G119 in lexicographic original group order.",
+    "nA": "Number of stored A relative-energy images, verified across all three models. All B profiles have seven.",
+    "oxide": "Original reference family equals oxide.",
+    "u_proxy": "Endpoint species include O or F and at least one of V, Cr, Mn, Fe, Co, Ni, Mo, W.",
+    "endpoint": "Original ambiguous_endpoint flag, equal across both tracks.",
+    "winding": "A path_end_winding_A exceeds 0.05 angstrom.",
+    "A_mp,A_omat,A_chgnet,B_mp,B_omat,B_chgnet": "Forward barrier in eV, discrete maximum minus first image energy in source order.",
+    "y": "Previously extracted DFT forward barrier bf_eV, in eV."
+  },
+  "test_csv": "7cef6421e5e954b98205c28ec10c466edd88a53257eace976f39844a44f4060f",
+  "development_profiles": "c2290b56f7a605e54cc96998a2696263c22473aa538e549cc9af6bf7aec03874",
+  "geometry": "9938371cc51d74c16e257e22f01dca6fb75e6210d12c93c16c89848bdebec29a",
+  "test_hosts": 119,
+  "development_hosts": 59
+}

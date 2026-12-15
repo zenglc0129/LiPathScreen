@@ -1,0 +1,24 @@
+{
+  "definitions": {
+    "formula": "GCD-reduced simulated-cell stoichiometry (including its Li vacancy); Li first. family is inherited from the original split. It labels Li-Sr-N as other.",
+    "mobile": "Li with largest norm of the ordered endpoint minimum-image displacement, first index in an exact tie. Frozen geometry constructor with triclinic ASE MIC.",
+    "dmin": "Minimum over interior images and all distinct atom identities under 3D PBC; ASE triclinic neighbor search bounded by a witnessed mobile Li neighbor.",
+    "li_min": "Minimum mobile Li to a distinct site over interior images; li_x names that species.",
+    "li_anion": "Interior minimum from mobile Li to O/S/F/Cl/N over distinct sites, element proxy without oxidation-state assignment; li_anion_x identifies the species.",
+    "detour": "Maximum perpendicular distance of sequential-MIC-unwrapped mobile Li positions to the infinite straight line through that band's own unwrapped endpoints.",
+    "host_rms,host_max": "At peak_image, RMS and largest individual MIC displacement among all nonmobile atoms (including other Li) relative to direct linear MIC interpolation at identical normalized image index j/(n-1).",
+    "host_rms_max": "Maximum host RMS displacement among interior images. B host displacements are zero.",
+    "peak_image": "First maximum of archived DFT relative energy on A. On B/IDPP, first maximum of the pointwise three-model median energy; this locates a frame only and can differ from the median of modelwise barrier maxima used as a predictor.",
+    "peak_at_endpoint": "1 for either endpoint, retained; peak_source identifies energy source.",
+    "endpoint": "Event-level endpoint ambiguity in the frozen constructor: alternative periodic Li image within 0.05 angstrom or second Li jump at least 80% of largest.",
+    "winding": "Event-level Frobenius norm of the A vs B unwrapped net displacement difference over all atoms >0.05 angstrom. band_winding is this flag for the row's own band vs B. band_winding_natoms counts sites with nonzero net lattice shift.",
+    "gate_delta": "At peak progress, find the two distinct O/S/F/Cl/N sites nearest linear mobile Li under PBC. Keep their identities and nearest periodic copies. Half their separation after applying actual host MIC displacements minus half their linear separation (positive = opening). This fixed-pair proxy does not identify a coordination polyhedron or a conducting window."
+  },
+  "band_counts": {
+    "A": 168,
+    "B": 168,
+    "IDPP": 23
+  },
+  "units": "All lengths in angstrom; every image and atom index is zero-based.",
+  "scope": "168 public development events in 59 host groups, original atom order and source direction."
+}

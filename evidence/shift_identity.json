@@ -1,0 +1,110 @@
+{
+  "arms": {
+    "A": {
+      "n": 362,
+      "errors": 126,
+      "kept": 73,
+      "kept_errors": 13,
+      "low": {
+        "low": 129,
+        "large_low": 31,
+        "O": 6,
+        "U": 17,
+        "other_large": 8
+      },
+      "median_center_residual_eV": 0.0,
+      "max_abs_centered_range_error_eV": 0.0,
+      "max_abs_reference_shift_range_error_eV": 0.0,
+      "max_closure_error_eV": 0.0
+    },
+    "B": {
+      "n": 362,
+      "errors": 318,
+      "kept": 73,
+      "kept_errors": 55,
+      "low": {
+        "low": 68,
+        "large_low": 51,
+        "O": 40,
+        "U": 8,
+        "other_large": 3
+      },
+      "median_center_residual_eV": 0.0,
+      "max_abs_centered_range_error_eV": 0.0,
+      "max_abs_reference_shift_range_error_eV": 0.0,
+      "max_closure_error_eV": 0.0
+    }
+  },
+  "statistics": {
+    "A.R": {
+      "estimate": 0.34806629834254144,
+      "lo": 0.28532401055408974,
+      "hi": 0.41786743515850144,
+      "valid": 5000,
+      "invalid": 0
+    },
+    "A.K": {
+      "estimate": 0.1780821917808219,
+      "lo": 0.07243788819875778,
+      "hi": 0.33343749999999844,
+      "valid": 5000,
+      "invalid": 0
+    },
+    "A.G": {
+      "estimate": -0.16998410656171953,
+      "lo": -0.2652931938732427,
+      "hi": -0.03755669610885655,
+      "valid": 5000,
+      "invalid": 0
+    },
+    "B.R": {
+      "estimate": 0.8784530386740331,
+      "lo": 0.8287457549799787,
+      "hi": 0.9213868473014479,
+      "valid": 5000,
+      "invalid": 0
+    },
+    "B.K": {
+      "estimate": 0.7534246575342466,
+      "lo": 0.6333333333333333,
+      "hi": 0.8405969634230501,
+      "valid": 5000,
+      "invalid": 0
+    },
+    "B.G": {
+      "estimate": -0.12502838113978654,
+      "lo": -0.2203205247056642,
+      "hi": -0.06125237416904089,
+      "valid": 5000,
+      "invalid": 0
+    },
+    "delta.R": {
+      "estimate": 0.5303867403314917,
+      "lo": 0.45204972095383056,
+      "hi": 0.6006111610331558,
+      "valid": 5000,
+      "invalid": 0
+    },
+    "delta.K": {
+      "estimate": 0.5753424657534247,
+      "lo": 0.3684210526315789,
+      "hi": 0.6973684210526316,
+      "valid": 5000,
+      "invalid": 0
+    },
+    "delta.G": {
+      "estimate": 0.04495572542193299,
+      "lo": -0.13326617981194863,
+      "hi": 0.14632854022721223,
+      "valid": 5000,
+      "invalid": 0
+    }
+  },
+  "retention_identity_max_residual": 1.1102230246251565e-16,
+  "interpretation": [
+    "Full cohort. The retained-risk difference was 57.5 (36.8, 69.7) percentage points. The difference before selection was 53.0 (45.2, 60.1) points and the difference in departures from random selection was 4.5 (−13.3, 14.6) points.",
+    "Seven-image stratum. The retained-risk difference was 58.8 (27.8, 83.3) percentage points. The difference before selection was 47.1 (35.8, 58.2) points and the difference in departures from random selection was 11.8 (−18.9, 35.6) points.",
+    "The intervals for differences in relative screening gain include zero. They establish neither a difference in gain nor equivalence. Equation (5) is a descriptive decomposition of observed cohort risks and does not identify a causal effect."
+  ],
+  "identity": "median(delta)=0, b-y=(b-q)+(q-y). The range of b equals the range of b-q and that of b-y up to floating-point precision."
+}
