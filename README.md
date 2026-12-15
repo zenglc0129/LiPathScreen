@@ -8,6 +8,14 @@ Path A uses archived DFT geometries. Path B uses seven linearly interpolated ima
 
 Among the 68 events with a spread of at most 0.10 eV on path B, 15 predictions on A and 51 on B had an absolute error of at least 0.15 eV. The paired risk difference (B minus A) was 52.9 percentage points (95% host bootstrap interval, 37.9 to 66.7). Selecting the 73 lowest-spread events separately on each path gives different lists.
 
+## Group assignment and reproducibility
+
+The original split used seed `20261211`. Define H as the lowercase hexadecimal SHA-256 digest of a UTF-8 string. Within each connected component of the LiTraj index, take the lexicographically smallest original `edge_id`. The group key is `g-` followed by the first 16 characters of H(`20261211|group|` + edge_id). Sort groups in ascending order of H(`20261211|split|` + group_key). The cumulative boundaries are the floors of 0.4, 0.6, 0.7, 0.8 and 1.0 times 594. In order, the five partitions contain 237, 119, 59, 60 and 119 groups.
+
+These instructions describe the original split from the upstream identifiers. The released event keys are already hashed. For the statistical analysis use the supplied host codes and event keys directly. The separate bootstrap seed is `491215`.
+
+The [table guide](PROVENANCE_MAP.md) uses the manuscript numbering. For reproducibility, archived scripts and intermediate files retain their original identifiers. In order, S5b, S5c, S6, S7, S8, S8b, S8c and S9 in these files correspond to Tables S6 through S13 in the supplementary material.
+
 ## Reproducing the analysis
 
 Use Python 3.12.10 in a fresh virtual environment. Run these commands from the repository root with a writable parent directory.

@@ -38,11 +38,11 @@ flowchart TD
   C["P and C rosters"] --> D
   C --> S
   A["Development geometry"] --> D
-  S --> X["Tables S2 through S8 including S5b and S5c"]
+  S --> X["Tables S2 through S10"]
   D --> Y["Development event and case tables"]
   Y --> B["case_tables.py"]
   P --> B
-  B --> Q["Tables S8b and S8c and peak_check.py"]
+  B --> Q["Tables S11 and S12 and peak_check.py"]
   Y --> U["diagnostics.py"]
   Y --> V["Fig. 4"]
   P --> V
@@ -50,7 +50,7 @@ flowchart TD
   L["Protocol definitions"] --> Z["Fig. 1"]
   H["Historical aggregates"] --> K["historical_crosscheck.py"]
   F --> K
-  K --> O["Table I, Tables S1 and S9, H1 through H3"]
+  K --> O["Table I, Tables S1 and S13, H1 through H3"]
 ```
 
 ## Common analysis rules
@@ -63,7 +63,7 @@ For a given band, R is full risk, K is retained risk and G = K − R. A reductio
 
 ## Display map
 
-`supplement_tables.py` compares S2–S8 against the corresponding grids in `R49_supplement.md` and S5b/S5c against `S5b.md`. `case_tables.py` checks both added P tables in `S8b.md`. `plot_results.py` calls all five drawing functions. `verify_figures.py` checks the SVG, vector PDF and 600 dpi PNG outputs, including selected case labels and plot limits.
+`supplement_tables.py` compares S2–S5 and S8–S10 against the corresponding grids in `R49_supplement.md` and S6/S7 against `S5b.md`. `case_tables.py` checks Tables S11 and S12 in `S8b.md`. `plot_results.py` calls all five drawing functions. `verify_figures.py` checks the SVG, vector PDF and 600 dpi PNG outputs, including selected case labels and plot limits.
 
 | Display | Input or intermediate | Script and selection |
 | --- | --- | --- |
@@ -77,14 +77,14 @@ For a given band, R is full risk, K is retained risk and G = K − R. A reductio
 | Table S3 | `paired_path_summary.csv` | `supplement_tables.py` uses the five populations of Fig. 3(b), paired counts and the median of within-event changes in a. |
 | Table S4 | `risk_coverage.csv` | `supplement_tables.py` uses the four Fig. 2 targets, including B minus A differences in K and G. Retention at 20% selects 73 events per band. |
 | Table S5 | `threshold_sensitivity.csv` | `supplement_tables.py` crosses s cutoffs 0.05, 0.10 and 0.20 eV with a cutoffs 0.10, 0.15 and 0.20 eV for each band. |
-| Table S5b | `matched_7img_stats.json` | `matched.py` tabulates `composition` for all 362 events, 277 with five A images and 85 with seven. `check_counts.py` verifies counts. Hosts can recur across strata. |
-| Table S5c | `matched_7img_stats.json` | `matched.py` restricts to `nA=7`, keeps 17 per band at 20% and records arms, transitions, estimates and valid draws. `check_counts.py` independently checks counts and denominator support and calls the interval replay. Only five A events and two B events had low spread. Their one shared event supports counts only. |
-| Table S6 | `risk_strata.csv` | `supplement_tables.py` uses oxide and proxy presence or absence, then the subsets free of endpoint flags, winding flags or both. Subsets overlap. |
-| Table S7 | `geometry_stress_events.csv` | `supplement_tables.py` numbers C01–C11 in file order. All 11 events from eight groups have `B_dmin` < 1 Å. Compare B and IDPP using the linear minimum pair species and the change in absolute error. |
-| Table S8 | `prior_development_pairs.csv` | `supplement_tables.py` takes the `mp` row of each triplet for its repeated three-model summary. P01–P04 are low O, P05–P07 low U, P08 the higher-spread substitute and P09–P12 the controls. The 12 events span 12 groups. |
-| Table S8b | `case_physics.csv` | `case_tables.py` selects P geometry and signed errors. `analyze_dev_mechanisms.py` checks (qB − y) = (qB − qA) + (qA − y) before rounding. |
-| Table S8c | `case_physics.csv`, `dev_profiles.csv` | `case_tables.py` checks the directed maxima for P01–P12 and reports y and the three checkpoint values on A, B and IDPP. |
-| Table S9 | `history/replay_seeds.csv`, `history/historical_outcomes.json` | `historical_crosscheck.py` checks the four policies at 32, 64 and 128 labels. The normalized trapezoidal area uses weights 1/6, 1/2 and 1/3. Paired intervals use control minus candidate. |
+| Table S6 | `matched_7img_stats.json` | `matched.py` tabulates `composition` for all 362 events, 277 with five A images and 85 with seven. `check_counts.py` verifies counts. Hosts can recur across strata. |
+| Table S7 | `matched_7img_stats.json` | `matched.py` restricts to `nA=7`, keeps 17 per band at 20% and records arms, transitions, estimates and valid draws. `check_counts.py` independently checks counts and denominator support and calls the interval replay. Only five A events and two B events had low spread. Their one shared event supports counts only. |
+| Table S8 | `risk_strata.csv` | `supplement_tables.py` uses oxide and proxy presence or absence, then the subsets free of endpoint flags, winding flags or both. Subsets overlap. |
+| Table S9 | `geometry_stress_events.csv` | `supplement_tables.py` numbers C01–C11 in file order. All 11 events from eight groups have `B_dmin` < 1 Å. Compare B and IDPP using the linear minimum pair species and the change in absolute error. |
+| Table S10 | `prior_development_pairs.csv` | `supplement_tables.py` takes the `mp` row of each triplet for its repeated three-model summary. P01–P04 are low O, P05–P07 low U, P08 the higher-spread substitute and P09–P12 the controls. The 12 events span 12 groups. |
+| Table S11 | `case_physics.csv` | `case_tables.py` selects P geometry and signed errors. `analyze_dev_mechanisms.py` checks (qB − y) = (qB − qA) + (qA − y) before rounding. |
+| Table S12 | `case_physics.csv`, `dev_profiles.csv` | `case_tables.py` checks the directed maxima for P01–P12 and reports y and the three checkpoint values on A, B and IDPP. |
+| Table S13 | `history/replay_seeds.csv`, `history/historical_outcomes.json` | `historical_crosscheck.py` checks the four policies at 32, 64 and 128 labels. The normalized trapezoidal area uses weights 1/6, 1/2 and 1/3. Paired intervals use control minus candidate. |
 | Fig. S1 | `dev_profiles.csv` | `plot_s1.py` draws `FigS1_paired_profiles` for every P01–P07 case, with five A and seven B and IDPP images. DFT curves occur only on A. The other panels repeat the A maximum as a guide. |
 
 ## Development checks and limits
@@ -102,4 +102,4 @@ For a given band, R is full risk, K is retained risk and G = K − R. A reductio
 | --- | --- |
 | H1 | `history/agreement_support.csv` gives eight common underestimates in five test hosts among 68 low-spread B events. The positive class fell below the required 20 events and ten hosts. Ranking remains inconclusive. |
 | H2 | The B correction gave −6.52% relative MAE improvement. Both predictors missed the required screening coverage. Candidate intervals covered 329/362 events and 95/119 entire hosts (79.83%), below the 90% host target. The historical calibration order statistic cannot be reconstructed from the saved radius. |
-| H3 | `history/replay_seeds.csv` supplies 60 policy-by-seed-by-budget MAEs for seeds 1201–1205. Table S9 area means can be recomputed. The candidate had the largest mean area. Each archived named-control interval includes zero. The original comparison against the best control selected within each draw also failed. These intervals are historical summaries. |
+| H3 | `history/replay_seeds.csv` supplies 60 policy-by-seed-by-budget MAEs for seeds 1201–1205. Table S13 area means can be recomputed. The candidate had the largest mean area. Each archived named-control interval includes zero. The original comparison against the best control selected within each draw also failed. These intervals are historical summaries. |
